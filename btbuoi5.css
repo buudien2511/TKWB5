@@ -1,0 +1,99 @@
+/* Thiết lập cơ bản cho trang */
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Màu nền xám nhạt */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Container chứa tất cả các khối */
+.container {
+    width: 100%;
+    max-width: 400px; /* Chiều rộng tối đa để giống hình mẫu */
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Khoảng cách giữa các khối */
+}
+
+/* Phong cách chung cho từng khối (Card) */
+.card {
+    background-color: #ffffff; /* Nền trắng cho khối */
+    border: 1px solid #ccc; /* Viền xám nhạt */
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Bóng nhẹ */
+}
+
+.card-title {
+    margin-top: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* --- Phong cách cho Khối 1: Danh sách việc cần làm --- */
+.todo-list ul {
+    list-style-type: disc; /* Dấu chấm mặc định */
+    padding-left: 20px;
+    margin: 10px 0 0 0;
+}
+
+.todo-list li {
+    margin-bottom: 5px;
+    font-size: 0.95em;
+}
+
+/* --- Phong cách cho Khối 2: Đăng ký học (Form) --- */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block; /* Đảm bảo label nằm trên input */
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* Bao gồm padding và border trong width */
+    font-size: 0.9em;
+}
+
+.btn-submit {
+    background-color: #000; /* Màu nền nút đen */
+    color: #fff; /* Chữ trắng */
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* --- Phong cách cho Khối 3: Bảng điểm --- */
+.scoreboard table {
+    width: 100%;
+    border-collapse: collapse; /* Gộp các đường viền lại */
+    margin-top: 10px;
+}
+
+.scoreboard th, .scoreboard td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+    font-size: 0.95em;
+}
+
+.scoreboard th {
+    background-color: #f2f2f2; /* Màu nền cho header */
+    font-weight: bold;
+}
